@@ -1,6 +1,6 @@
 http://jsbin.com/uMiwuGe/2/edit?html,js,output
 
-window.App = Ember.Application.create();
+`window.App = Ember.Application.create();
 
 App.Router.map(function () {
 });
@@ -426,3 +426,4 @@ App.DataTableView = Em.View.extend({
 });
 
 
+`
